@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "tag": "make-4.4.1-1",
+  "tag": "make-4.4.1-2",
   "files": {
     "make.wasm": {
-      "size": 271910,
-      "sha256": "d0792918ec34697d06bee23dbf080b9ec089fa544d5ff803c53c4bac33390159",
+      "size": 274601,
+      "sha256": "618bdf16ee796de603a7bdcc14eb88ef9f6b769d5342bfd1d6444aed916c8e3b",
       "payloadKind": "zip",
       "chunks": [
         {
           "name": "make.zip",
-          "size": 109274,
-          "sha256": "a1a451caeb22af3bcfbd183d2becd365014cb45f01c60ed85021d6580e642dc2"
+          "size": 110314,
+          "sha256": "9ed154a5416783f167e0ca33f84f768a00d7020b27ed93dea5e5b134401b9763"
         }
       ]
     }
